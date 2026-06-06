@@ -1,0 +1,56 @@
+{
+  "wakeword": {
+    "enabled": true,
+    "phrase": "computer",
+    "chunk_duration_seconds": 3.5,
+    "similarity_threshold": 0.72,
+    "context_max_entries": 8,
+    "audio_queue_max_chunks": 48,
+    "transcript_queue_max_entries": 64
+  },
+  "memory": {
+    "enabled": true,
+    "base_dir": "data/memory",
+    "retrieval_limit": 6,
+    "classification_min_confidence": 0.55
+  },
+  "stt": {
+    "model": "medium",
+    "language": "de",
+    "beam_size": 5,
+    "best_of": 5,
+    "temperature": 0.0,
+    "vad_filter": true,
+    "min_silence_duration_ms": 500,
+    "speech_pad_ms": 250,
+    "condition_on_previous_text": false,
+    "initial_prompt": "Dies ist ein deutsches Gespraech. Es kann um Technik, Alltag, Gesundheit, Ernaehrung, Arbeit oder persoenliche Themen gehen.",
+    "voice_activity_threshold": 0.008,
+    "utterance_silence_seconds": 1.8,
+    "pre_speech_pad_seconds": 0.3,
+    "min_speech_duration_seconds": 0.35,
+    "max_utterance_seconds": 20.0
+  },
+  "tools": {
+    "enabled": true,
+    "max_steps": 4,
+    "allowed_roots": [
+      "."
+    ],
+    "browser_allowed_schemes": [
+      "http",
+      "https"
+    ],
+    "write_create_directories": true,
+    "max_read_chars": 20000,
+    "max_write_chars": 50000,
+    "max_directory_entries": 200,
+    "allow_all_programs": true,
+    "allowed_programs": [
+      "notepad.exe",
+      "explorer.exe",
+      "code.exe",
+      "python.exe"
+    ]
+  }
+}
